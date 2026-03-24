@@ -50,9 +50,3 @@ Key analyses performed:
 - Rolling cumulative layoffs  
 - Top 5 companies by layoffs per year  
 
-### Example Query — Top Companies by Layoffs
-```sql
-SELECT company, SUM(total_laid_off) AS total_laid_off
-FROM layoffs_staging2
-GROUP BY company
-ORDER BY total_laid_off DESC;
