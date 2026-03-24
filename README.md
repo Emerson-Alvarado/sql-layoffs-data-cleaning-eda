@@ -2,7 +2,6 @@
 
 ## Overview
 This project demonstrates **end-to-end SQL data cleaning and exploratory data analysis (EDA)** using a real-world layoffs dataset.  
-The workflow includes staging tables, duplicate removal, data standardization, null handling, and trend analysis using window functions and CTEs.
 
 ## Objectives
 - Clean and standardize raw layoff data  
